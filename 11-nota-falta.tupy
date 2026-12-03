@@ -1,0 +1,21 @@
+# Declarar uma variavel
+real nota
+inteiro falta
+
+
+# Ler a variavel
+
+ler(nota)
+ler(falta)
+
+# Verificar se o números são VERDADEIROS
+
+se falta > 15:  
+    escrever("O aluno foi reprovado!")
+    
+senão se nota < 50.0:
+    escrever("O aluno foi reprovado!")
+    
+senão:
+    escrever("O aluno foi aprovado!")
+

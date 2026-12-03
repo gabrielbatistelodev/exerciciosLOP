@@ -1,0 +1,17 @@
+# Declarar uma variavel
+real nota
+
+# Ler a variavel
+
+ler(nota)
+
+# Verificar se o números são VERDADEIROS
+
+se nota>=7.0:   
+    escrever("Aprovado!")
+
+senão se nota>5.0 e nota<=6.9:
+    escrever("Recuperação!")
+    
+senão: 
+    escrever("Reprovado")

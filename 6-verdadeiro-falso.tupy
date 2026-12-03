@@ -1,0 +1,16 @@
+# Declarar dois valores
+logico X <- verdadeiro
+logico Y <-verdadeiro
+
+
+
+# Verificar se o números são VERDADEIROS
+
+se X=verdadeiro e Y=verdadeiro:   
+    escrever("Ambos os valores são verdadeiros")
+    
+senão se X!=Y:
+    escrever("Os valores são diferentes")
+
+senão:
+    escrever("Ambos os valores são falsos")

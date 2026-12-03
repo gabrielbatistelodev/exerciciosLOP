@@ -1,0 +1,15 @@
+# Declarar uma variavel
+real valor
+
+
+# Ler a variavel
+
+ler(valor)
+
+# Verificar se o números são VERDADEIROS
+
+se valor > 100.0:   
+    escrever("O valor da sua compra com desconto é: ", valor-(valor/10.0))
+    
+senão:
+    escrever("O valor da sua compra com desconto é: ", valor-(valor/20.0))

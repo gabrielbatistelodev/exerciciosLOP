@@ -1,0 +1,14 @@
+# Declarar uma variavel
+inteiro X
+
+# Ler a variavel
+
+ler(X)
+
+# Verificar se o números são VERDADEIROS
+
+se X mod 3 != 0 ou X mod 5 != 0:   
+    escrever("Não é multiplo de 3 e 5")
+
+senão:
+    escrever("O valor é multiplo 3 e 5")

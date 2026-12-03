@@ -1,0 +1,14 @@
+# Declarar uma variavel
+inteiro X
+
+# Ler a variavel
+
+ler(X)
+
+# Verificar se o números são VERDADEIROS
+
+se X mod 2 = 0:   
+    escrever("O valor é par então somamos 5:", X+5)
+
+senão:
+    escrever("O valor é ímpar então somamos 5:", X+8)
